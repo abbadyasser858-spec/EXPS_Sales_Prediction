@@ -28,7 +28,7 @@ wheels/
 
 # Jupyter Notebook
 .ipynb_checkpoints
-*.ipynb
+
 
 # IDE
 .vscode/
@@ -45,9 +45,7 @@ Thumbs.db
 *.log
 logs/
 
-# Dataset files (optional)
-*.csv
-data/
+
 
 # Temporary files
 *.tmp
